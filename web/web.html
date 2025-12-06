@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>samtuk university</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/f51294b63c.js" crossorigin="anonymous"></script>
+   <script src="script.js" defer></script>
+</head>
+<body>
+    <section class="header">
+<nav>
+<a href="#" class="logo">
+    <img src="images/samtuk university.png" alt="logo">
+</a>
+<div class="nav-links" id="navlinks">
+    <i class="fa fa-times" onclick="hideMenu()"></i>
+    <ul>
+        <li><a href="web.html">HOME</a></li>
+        <li><a href="about us.html">ABOUT US</a></li>
+        <li><a href="courses.html">COURSES</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+        <li><a href="index.html">CONTACT</a></li>
+        <button class="login-btn">LOG IN</button>
+    </ul>
+</div>
+<i class="fa fa-bars" onclick="showMenu()"></i> 
+</nav>
+<div class="text-box">
+<h1>Samtuk university</h1>
+<p>Helping you through the journey of university studies</p>
+<a href="" class="hero-btn">visit us to know more</a>
+</div>
+    </section>
+      <!---- popup form ----->
+      <div class="blur-bg-overlay"></div>
+      <div class="form-popup">
+          <span class="close-btn material-symbols-rounded">close</span>
+      <div class="form-box login">
+          <div class="form-details">
+      <h2>welcome Back</h2>
+      <p>please log in using your student number and your corresponding password</p>
+          </div>
+          <div class="form-content">
+      <h2>LOGIN</h2>
+      <form action="#">
+          <div class="input-field">
+      <input type="text" required>
+      <label>Email</label>
+          </div>
+          <div class="input-field">
+              <input type="password" maxlength="8" required>
+              <label>password</label>
+                  </div>
+                 <a href="#" class="forgot-pass">fogort password</a> 
+                 <button type="submit">Log in</button>
+      </form>
+      <div class="bottom-link">
+      Don't have an account?
+      <a href="#" id="Signup-link">Signup</a>
+      </div>
+          </div>
+      </div>
+      <div class="form-box Signup">
+         <div class="form-details">
+            <h2>Create Account</h2>
+               <p>To proceed enter the required details</p>
+          </div>
+          <div class="form-content">
+      <h2>Signup</h2>
+      <form action="#">
+          <div class="input-field">
+      <input type="text" required>
+      <label>Enter your email</label>
+          </div>
+          <div class="input-field">
+              <input type="password" maxlength="8" required>
+              <label>create password</label>
+                  </div>
+                 <div class="policy-text">
+                 <input type="checkbox" id="policy">
+                 <label for="policy">
+                  I agree the 
+                  <a href="#">Terms and conditions</a>
+                 </label>
+                 </div>
+                 <button type="submit">Sign up</button>
+      </form>
+      <div class="bottom-link">
+      Already have an account?
+      <a href="#" id="login-link">login</a>
+      </div>
+          </div>
+      </div>
+      </div>
+<!-------------- course--------------->
+
+<section class="course">
+<h1>Academics</h1>
+<p>Producing highly qualified graduates imparted with requisite competencies and skills for various fields for global service.</p>
+
+<div class="row">
+<div class="course-col">
+<h3>Diploma</h3>
+<p>shape your career path by laying down a firm foundation through excellent training at the diploma level.</p>
+</div>
+<div class="course-col">
+    <h3>Undergraduate</h3>
+    <p>Launch successful careers through establishment of firm foundations in diverse fields of study.</p>
+    </div>
+    <div class="course-col">
+        <h3>post graduate</h3>
+        <p>Producing highly qualified manpower through excellent postgraduate training and research.</p>
+        </div>
+</div>
+
+</section>
+
+<!------ campus ------>
+
+<section class="campus">
+<h1>OUR CAMPUS</h1>
+<p>Different places where you can find us for our sevices</p>
+<div class="row">
+<div class="campus-col">
+<img src="images/kibwezi.jpg">
+<div class="layer">
+<h3>kibwezi</h3>
+</div>
+</div>
+<div class="campus-col">
+    <img src="images/macha.jpg">
+    <div class="layer">
+    <h3>Machakos</h3>
+</div>
+    </div>
+    <div class="campus-col">
+        <img src="images/nairobi.jpg">
+        <div class="layer">
+        <h3>Nairobi</h3>
+        </div>
+    </div>
+</div>
+</section>
+
+<!----------Facilities------------>
+
+<section class="facilities">
+<h1>OUR FACILITIES</h1>
+<p>various facilities avilable in our institution</p>
+<div class="row">
+<div class="facilities-col" >
+<img src="images/library.jpg">
+<h3>Northern library</h3>
+<p>Providing conducive environment for your studies and research</p>
+</div>
+<div class="facilities-col" >
+    <img src="images/play.jpg">
+    <h3>Play ground</h3>
+    <p>Empowering your off-class skills and talents</p>
+    </div>
+    <div class="facilities-col" >
+        <img src="images/cafetaria.jpg">
+        <h3>Tasty and Healthy food</h3>
+        <p>Offering nutritious meals and healthy refreshments</p>
+        </div>
+</div>
+
+</section>
+
+
+<!----------testimonials--------->
+
+<section class="testimonials">
+    <h1>comments from our students</h1>
+    <p>here is a variety of feedbacks from our students and other stake holders</p>
+
+    <div class="testimonials">
+        <div class="testimonials-col">
+            <img src="images/WIN_20241011_14_58_16_Pro.jpg">
+            <div>
+                <p>very proud to be an alumni samtuk university<br>may you grow to greater levels.</p>
+                <h3>apprecato bouy</h3>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+      </div>
+            <div class="testimonials-col">
+                <img src="images/WIN_20241007_12_26_36_Pro.jpg">
+                <div>
+                    <p>your quality services create a unique feature in the rest of the world<br>very honoured to have studied at samtuk university </p>
+                    <h3>brill joe</h3>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half-stroke"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+        </div>
+    </div>
+</section>
+
+<!---------- call to action ------------->
+<section class="cta">
+<h1>Enrol for various online courses</h1>
+<a href="" class="hero-btn">CONTACT US</a>
+</section>
+
+<!---------- Footer ------------->
+
+<section class="Footer">
+<h4>About us</h4>
+<p>#all in one</p>
+
+<div class="icons">
+    <i class="fa fa-facebook"></i>
+    <i class="fa fa-twitter"></i>
+    <i class="fa fa-instagram"></i>
+    <i class="fa fa-linkedin"></i>
+</div>
+<p>made with <i class="fa fa-heart-o"></i> by samuel mutuku</p>
+</section>
+
+
+
+ <!----------javascript for toggle menu------->
+    <script>
+
+        var navlinks = document.getElementById("navlinks");
+        function showMenu(){
+            navlinks.style.right = "0";
+        }
+        function hideMenu(){
+            navlinks.style.right = "-200px";
+        }
+
+    </script>
+</body>
+</html>
